@@ -32,7 +32,7 @@ const articleData = {
     createdAt: isEditMode ? undefined : new Date().toISOString().split('T')[0],
 };
 
-const url = isEditMode ? `${import.meta.env.VITE_API_URL}/articles/${id}` : `${import.meta.env.VITE_API_URL}/articles/${id}`;
+const url = isEditMode ? `${import.meta.env.VITE_API_URL}/articles/${id}` : `${import.meta.env.VITE_API_URL}/articles/`;
 const method = isEditMode ? 'PATCH' : 'POST';
 
 const response = await fetch(url, {
