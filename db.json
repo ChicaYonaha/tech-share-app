@@ -5,14 +5,14 @@
       "title": "React Hooksの完全理解",
       "content": "\n## React Hooksとは？\n\nReact Hooksは、関数コンポーネントで状態管理や副作用の処理を行うための仕組みです。\n\n### 主なHooks\n\n- **useState**：画面の状態を管理する\n- **useEffect**：データ取得などの副作用を処理する\n- **useContext**：コンポーネント間でデータを共有する\n\n### 学習のポイント\n\nHooksを理解すると、複雑な画面も整理して実装できるようになります。まずはuseStateとuseEffectから使いこなしていきましょう！\n",
       "author": "Tech Taro",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-05-14"
     },
     {
       "id": "2",
       "title": "Tailwind CSSで爆速コーディング",
       "content": "\n## Tailwind CSSとは？\n\nTailwind CSSは、HTMLやJSXにクラスを指定してデザインを整えるCSSフレームワークです。\n\n### 主なメリット\n\n- **効率化**：CSSファイルを何度も行き来せずに済む\n- **統一感**：共通のクラスでデザインを管理できる\n- **柔軟性**：余白や色、レイアウトを細かく調整できる\n\n### 活用のポイント\n\n最初はクラス名を覚えるのが大変ですが、繰り返し使うことで効率よく画面を作成できるようになります。\n",
       "author": "Tech Taro",
-      "createdAt": "2026-12-17"
+      "createdAt": "2026-05-15"
     },
     {
       "title": "テスト用",
@@ -20,13 +20,6 @@
       "author": "Tech Taro",
       "createdAt": "2026-12-17",
       "id": "Pr2skfuxa88"
-    },
-    {
-      "title": "テスト用",
-      "content": "テスト用２",
-      "author": "Tech Taro",
-      "createdAt": "2026-12-18",
-      "id": "48Nqe58uHQg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
