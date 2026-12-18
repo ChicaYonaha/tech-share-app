@@ -20,6 +20,13 @@
       "author": "Tech Taro",
       "createdAt": "2026-12-17",
       "id": "Pr2skfuxa88"
+    },
+    {
+      "title": "テスト用",
+      "content": "テスト用２",
+      "author": "Tech Taro",
+      "createdAt": "2026-12-18",
+      "id": "48Nqe58uHQg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
