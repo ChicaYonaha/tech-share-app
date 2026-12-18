@@ -15,7 +15,7 @@ export default function Editor(){
 useEffect(() => {
     if(!user) { navigate('/'); return; }
     if(isEditMode) {
-        fetch(`http://localhost:3000/articles/${id}`)
+        fetch(`${import.meta.env.VITE_API_URL}/articles/${id}`)
         .then((res) => res.json())
         .then((data) => { setTitle(data.title); setContent(data.content); });
     }
@@ -32,7 +32,7 @@ const articleData = {
     createdAt: isEditMode ? undefined : new Date().toISOString().split('T')[0],
 };
 
-const url = isEditMode ? `http://localhost:3000/articles/${id}` : 'http://localhost:3000/articles';
+const url = isEditMode ? `${import.meta.env.VITE_API_URL}/articles/${id}` : `${import.meta.env.VITE_API_URL}/articles/${id}`;
 const method = isEditMode ? 'PATCH' : 'POST';
 
 const response = await fetch(url, {
